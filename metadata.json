@@ -1,0 +1,6 @@
+{
+  "name": "The Center For Permanent and Corrective Cosmetics",
+  "description": "Institute & Distributor for Esthetic Devices & Cosmetics in Orlando, FL. Accredited PMU, SMP, Fibroblast, and Medical Esthetics certification courses with professional hardware and Business-in-a-Box included.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
